@@ -1,0 +1,65 @@
+.Header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.left{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.left h2{
+    width: 50%;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.middle{
+    width: 50%;
+    font-size: 18px;
+    border-left: 4px gray solid;
+    padding-left: 10px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 4px;
+}
+
+.right{
+    width: 20%;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    font-size: 18px;
+}
+
+.NavBar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.NavBar ul{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.NavBar ul li{
+    list-style-type: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.NavBar ul li a{
+    text-decoration: none;
+    color: black;
+}
+
+.active{
+    color: blueviolet !important;
+}

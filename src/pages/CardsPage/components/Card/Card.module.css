@@ -1,0 +1,36 @@
+.Card{
+    position: relative;
+    width: 271px;
+    height: 295px;
+    display: flex;
+    align-items: center;
+}
+
+.Card h3{
+    position: absolute;
+    left: 25px;
+    border-radius: 15px;
+    margin-top: 10px;
+    top: 10px;
+    width: 80%;
+    text-align: center;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 10px;
+    background-color: rgba(248, 248, 248, 0.5);
+}
+
+.Card button{
+    position: absolute;
+    padding: 12px;
+    width: 70%;
+    border-radius: 12px;
+    background-color: rgba(244, 185, 33, 1);
+    border: 0;
+    left: 35px;
+    bottom: 30px;
+}
+
+.Card img{
+    width: 100%;
+}

@@ -1,0 +1,19 @@
+.wrapper{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 40px;
+    gap: 15px;
+    background-color: rgba(128, 128, 128, 0.162);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.wrapper a{
+    font-size: 22px;
+    color:darkslateblue;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: 0;
+}

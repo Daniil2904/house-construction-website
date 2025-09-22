@@ -1,0 +1,53 @@
+.CardsPage{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.CardsPage h2{
+    text-decoration: underline;
+}
+
+.cardList{
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.cardList h2{
+    margin-left: 508px;   
+}
+
+.BuildingMaterialsList{
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.BuildingMaterialsList h2{
+    margin-left: 508px;   
+}
+
+.inputs{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    gap: 10px;
+}
+
+.inputs input{
+    height: 25px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    padding: 5px;
+    outline: none;
+}
+
+.inputs button{
+    height: 30px;
+    background-color: rgb(222, 184, 135, 0.699);
+    border-radius: 12px;
+    border: 1px solid rgba(128, 128, 128, 0.558);
+}

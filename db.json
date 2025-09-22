@@ -1,0 +1,70 @@
+{
+  "home": [
+    {
+      "name": "Газобетон",
+      "img": "/assets/home1.svg",
+      "desc": "good",
+      "id": "1"
+    },
+    {
+      "name": "Газобетон",
+      "img": "/assets/home2.svg",
+      "desc": "good",
+      "id": "2"
+    },
+    {
+      "name": "Газобетон",
+      "img": "/assets/home3.svg",
+      "desc": "good",
+      "id": "3"
+    },
+    {
+      "name": "Газобетон",
+      "img": "/assets/home4.svg",
+      "desc": "good",
+      "id": "4"
+    },
+    {
+      "name": "Газобетон",
+      "img": "/assets/AeratedСoncrete.svg",
+      "desc": "good",
+      "id": "5"
+    },
+    {
+      "name": "Цемент",
+      "img": "/assets/Cement.svg",
+      "desc": "good",
+      "id": "6"
+    },
+    {
+      "name": "Арматура",
+      "img": "/assets/Armature.svg",
+      "desc": "good",
+      "id": "7"
+    },
+    {
+      "name": "Доска",
+      "img": "/assets/Board.svg",
+      "desc": "good",
+      "id": "8"
+    },
+    {
+      "name": "sss",
+      "desc": "asdadad",
+      "img": "/assets/home1.svg",
+      "id": "E4bX_1d"
+    }
+  ],
+  "users": [
+    {
+      "email": "sigma14715@gmail.com",
+      "password": "$2a$10$m02mxlykyCP8bKm2KfSSVuiRfD.8YQGdBne1ppQf6p.Ht2jpkSgSG",
+      "id": 1
+    },
+    {
+      "email": "pakd14715@gmail.com",
+      "password": "$2a$10$Gq/6Co4Tn8DseUOegrLM1ORsgMwW7a5CBnPDNdxpZ4KhMtvGppJUq",
+      "id": 2
+    }
+  ]
+}
